@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-groq
+duckduckgo-search
+wikipedia
+PyPDF2
+pypdf
+faiss-cpu
+sentence-transformers
+transformers
+tiktoken
+
